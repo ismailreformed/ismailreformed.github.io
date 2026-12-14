@@ -1,11 +1,11 @@
-# STATIC
+# web3: personal portfolio (Nuxt 3 + Tailwind 4, static)
 
-**This directory is not required, you can delete it if you don't want to use it.**
+- Dev: `npm install` then `npm run dev` (http://localhost:8085)
+- Build a plain static site: `npm run generate` (output in `.output/public`, host anywhere: Cloudflare Pages, Netlify, S3)
+- Content lives in `data/profile.ts`; sections are in `components/`.
+- Set `NUXT_PUBLIC_SITE_URL` to add canonical and `og:url`.
+- CV: `cv/cv.html` is the source of `public/cv/Md-Ismail-Hossain-CV.pdf`. Rebuild after editing it:
 
-This directory contains your static files.
-Each file inside this directory is mapped to `/`.
-Thus you'd want to delete this README.md before deploying to production.
-
-Example: `/static/robots.txt` is mapped as `/robots.txt`.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/guide/assets#static).
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --print-to-pdf=public/cv/Md-Ismail-Hossain-CV.pdf cv/cv.html
+```
