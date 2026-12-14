@@ -15,7 +15,7 @@ export const profile = {
 export const stats = [
   { v: '8+', l: 'Years building software' },
   { v: '6', l: 'Products led or built' },
-  { v: 'USA · UAE · BD', l: 'Markets shipped to' }
+  { v: 'USA · NL · UAE · BD', l: 'Markets shipped to' }
 ]
 
 export const jobs = [
@@ -40,7 +40,7 @@ export const jobs = [
 ]
 
 export const projects = [
-  { name: 'SendDesk', tag: 'Shipping platform', featured: true, text: 'My strongest project. An e-commerce shipping platform that lets online retailers automate shipping and returns. I led the build and managed a cross-functional team.', stack: ['Laravel', 'Nuxt.js', 'Multi-carrier', 'Label generation', 'Order sync', 'Live tracking'] },
+  { name: 'SendDesk', tag: 'Shipping platform · Netherlands', featured: true, text: 'My strongest project. An e-commerce shipping platform that lets online retailers automate shipping and returns. I led the build and managed a cross-functional team.', stack: ['Laravel', 'Nuxt.js', 'Multi-carrier', 'Label generation', 'Order sync', 'Live tracking'] },
   { name: 'Pactfi', tag: 'Fintech · New York, USA', text: 'End-to-end deal infrastructure for a private credit market platform. Backend architecture and core APIs in Laravel, Vue and Vuetify on the front, Docker (Sail) for dev and deploy.', stack: ['Laravel', 'Vue.js', 'Vuetify', 'Vuex', 'Docker'] },
   { name: 'AtoZ Vape / VapeUAE', tag: 'E-commerce · UAE', text: 'Nuxt storefronts on a Laravel API: SEO landing pages per emirate, structured data, admin back office, orders with cash on delivery, WhatsApp ordering and Google Business Profile support.', stack: ['Laravel 13', 'Nuxt 3', 'Tailwind 4', 'SEO', 'Sanctum'] },
   { name: 'Threefold', tag: 'Manufacturing · New York, USA', text: 'A digital ethical manufacturing platform that connects brands with certified factories. API development in Laravel and scalable architecture for matching and certification.', stack: ['PHP', 'Laravel', 'API design'] },
